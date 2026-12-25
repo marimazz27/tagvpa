@@ -36,7 +36,7 @@ const scene = new THREE.Scene();
 const camera = new THREE.PerspectiveCamera(40,1,.1,100);
 camera.position.set(0,0,10);
 const HALF_H = 10*Math.tan(20*Math.PI/180);   // setengah tinggi layar di bidang z=0
-let AX = 0;
+let AX = 0, CS = 1;
 const AY = HALF_H + .5;                        // titik gantung, sedikit di atas layar
 
 (function(){
@@ -52,7 +52,7 @@ const key = new THREE.DirectionalLight(0xffffff,1.1); key.position.set(3,5,8); s
 function resize(){
   const w=innerWidth,h=innerHeight; renderer.setSize(w,h,false);
   camera.aspect=w/h; camera.updateProjectionMatrix();
-  const hw=HALF_H*camera.aspect; AX = camera.aspect>1.2 ? hw*.5 : hw*.26;
+  const hw=HALF_H*camera.aspect; AX = camera.aspect>1.2 ? hw*.5 : hw*.26; CS = camera.aspect>1.2 ? .85 : .64;
 }
 addEventListener('resize',resize); resize();
 
@@ -153,7 +153,7 @@ spinG.add(body,pf,pb,ring);
 const RN=6, SEG=.62;
 const P=[], MASS=[0,1,1,1,1,1,1,.35];     // titik 0..RN = tali, RN+1 = dasar kartu
 for(let i=0;i<=RN;i++) P.push({x:AX,y:AY-i*SEG,px:AX,py:AY-i*SEG});
-P.push({x:AX,y:AY-RN*SEG-CARD_L,px:AX-.15,py:AY-RN*SEG-CARD_L});
+P.push({x:AX,y:AY-RN*SEG-CARD_L*CS,px:AX-.15,py:AY-RN*SEG-CARD_L*CS});
 const BI=RN+1;
 let spin=0, spinV=0, drag=null, stiff=1, flip=0, flipT=0, down=null;
 
@@ -165,7 +165,7 @@ function step(dt){
   for(let k=0;k<18;k++){
     for(let i=0;i<BI;i++){
       const a=P[i], b=P[i+1], wa=MASS[i], wb=MASS[i+1], ws=wa+wb;
-      const len = i===RN ? CARD_L : SEG, kk = i===RN ? 1 : stiff;
+      const len = i===RN ? CARD_L*CS : SEG, kk = i===RN ? 1 : stiff;
       const dx=b.x-a.x, dy=b.y-a.y, d=Math.hypot(dx,dy)||1e-4, f=(d-len)/d*kk;
       a.x+=dx*f*wa/ws; a.y+=dy*f*wa/ws; b.x-=dx*f*wb/ws; b.y-=dy*f*wb/ws;
     }
@@ -182,7 +182,7 @@ function updRibbon(){
     const a=pts[Math.max(0,j-1)], b=pts[Math.min(S,j+1)], p=pts[j];
     if(j) len+=p.distanceTo(pts[j-1]);
     let tx=b.x-a.x, ty=b.y-a.y; const d=Math.hypot(tx,ty)||1; tx/=d; ty/=d;
-    const nx=-ty*HW, ny=tx*HW, v=-len/1.4;
+    const nx=-ty*HW*CS, ny=tx*HW*CS, v=-len/1.4;
     pos.set([p.x+nx,p.y+ny,0,p.x-nx,p.y-ny,0],j*6);
     uvs.set([1,v,0,v],j*4);
   }
@@ -191,7 +191,7 @@ function updRibbon(){
 
 function draw(){
   const A=P[RN], B=P[BI], Q=P[RN-1];
-  clip.position.set(A.x,A.y,0); clip.rotation.z=Math.atan2(A.x-Q.x,-(A.y-Q.y));
+  clip.position.set(A.x,A.y,0); clip.scale.setScalar(CS); card.scale.setScalar(CS); clip.rotation.z=Math.atan2(A.x-Q.x,-(A.y-Q.y));
   card.position.set(A.x,A.y,0); card.rotation.z=Math.atan2(B.x-A.x,-(B.y-A.y));
   flip+=(flipT-flip)*.14;
   spinG.rotation.y=flip+Math.max(-1,Math.min(1,spin));
@@ -219,7 +219,7 @@ canvas.addEventListener('pointerdown',e=>{
 canvas.addEventListener('pointermove',e=>{
   if(!drag) return; e.preventDefault();
   const w=world(e); let x=w.x+off.x, y=w.y+off.y;
-  const dx=x-AX, dy=y-AY, d=Math.hypot(dx,dy), R=(drag.i===BI ? RN*SEG+CARD_L : RN*SEG)*1.2;
+  const dx=x-AX, dy=y-AY, d=Math.hypot(dx,dy), R=(drag.i===BI ? RN*SEG+CARD_L*CS : RN*SEG)*1.2;
   if(d>R){ x=AX+dx/d*R; y=AY+dy/d*R; }
   drag.x=x; drag.y=y;
 });
