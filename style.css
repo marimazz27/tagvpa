@@ -1,0 +1,26 @@
+:root{--pink:#2ee6b6;--rose:#2ee6b6;--lilac:#0f3d36;--ink:#e8fff8}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;overflow:hidden}
+body{font-family:"Segoe UI",Roboto,system-ui,sans-serif;color:var(--ink);
+background:radial-gradient(60vmax 60vmax at 80% 5%,#0f3d3688 0%,transparent 55%),radial-gradient(50vmax 50vmax at 5% 100%,#0a2a26 0%,transparent 60%),#070d0c}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;z-index:1;cursor:grab}
+#c:active{cursor:grabbing}
+nav{position:fixed;top:0;left:0;right:0;z-index:3;display:flex;justify-content:space-between;align-items:center;padding:calc(16px + env(safe-area-inset-top,0px)) 5vw 0;pointer-events:none}
+.logo{font-weight:800;font-size:17px}
+.links{display:flex;gap:26px;font-size:14px;font-weight:600;margin-right:12vw}
+.links a{color:var(--ink);text-decoration:none;pointer-events:auto;opacity:.75}
+.hero{position:fixed;z-index:2;left:5vw;bottom:calc(5vh + env(safe-area-inset-bottom,0px));max-width:min(560px,90vw);pointer-events:none}
+.tag{display:inline-block;font:600 12px ui-monospace,monospace;letter-spacing:.12em;padding:6px 12px;border-radius:99px;background:#ffffff14;margin-bottom:12px}
+h1{font-size:clamp(50px,12vw,118px);line-height:.92;font-weight:900;letter-spacing:-.03em}
+h1 span{display:block}
+.outline{color:transparent;-webkit-text-stroke:2px var(--rose)}
+.role{margin-top:14px;font-size:clamp(15px,2.4vw,20px)}
+.role b{color:var(--rose)}
+.desc{margin-top:8px;max-width:440px;font-size:14px;line-height:1.6;opacity:.8}
+.btns{display:flex;gap:10px;margin-top:16px}
+.btns a{pointer-events:auto;text-decoration:none;font-weight:700;font-size:14px;padding:12px 20px;border-radius:14px;background:var(--pink);color:#04130f;box-shadow:0 8px 20px #2ee6b655}
+.btns a+a{background:#ffffff14;color:var(--ink);box-shadow:none}
+.hint{position:fixed;z-index:3;right:5vw;bottom:calc(14px + env(safe-area-inset-bottom,0px));font-size:13px;font-weight:600;opacity:.7;pointer-events:none;transition:opacity .6s}
+.hint.hide{opacity:0}
+@media(min-width:900px){.hero{bottom:auto;top:52%;transform:translateY(-50%)}}
+@media(max-width:899px){.desc{display:none}.links{display:none}}
