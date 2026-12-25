@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id" class="pg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact | Nama Kamu</title>
+<link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+<nav><a class="logo" href="index.html">nama kamu</a><div class="links"><a href="index.html">Home</a><a href="about.html">About</a><a href="skills.html">Skills</a><a href="projects.html">Projects</a><a href="contact.html" class="on">Contact</a></div><button class="menu" aria-label="Menu">☰</button></nav>
+<main class="wrap">
+<span class="tag">contact</span>
+<h2>Kontak <span class="hl">Saya</span></h2>
+<p class="lead">Ada ide atau proyek? Hubungi saya lewat salah satu cara di bawah.</p>
+<div class="grid">
+<a class="box" data-href="email"><h3>Email</h3><p data-site="email">halo@email.com</p></a>
+<a class="box" data-href="whatsapp"><h3>WhatsApp</h3><p>Chat langsung</p></a>
+<a class="box" data-href="instagram"><h3>Instagram</h3><p>Lihat kegiatan saya</p></a>
+<a class="box" data-href="github"><h3>GitHub</h3><p>Lihat kode saya</p></a>
+</div>
+<form onsubmit="return false"><input id="n" placeholder="Namamu"><textarea id="m" rows="5" placeholder="Pesanmu"></textarea>
+<div class="btns"><a href="#" id="send">Kirim lewat Email</a></div></form>
+</main>
+<footer>© <span id="yr"></span> <span data-site="nama">nama kamu</span> · dibuat dengan Three.js</footer>
+<script src="nav.js?v=5"></script>
+<script>document.getElementById('send').onclick=function(e){e.preventDefault();var n=document.getElementById('n').value,m=document.getElementById('m').value;location.href='mailto:'+SITE.email+'?subject='+encodeURIComponent('Pesan dari '+n)+'&body='+encodeURIComponent(m);};</script>
+</body>
+</html>
