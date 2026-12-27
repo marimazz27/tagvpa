@@ -1,5 +1,5 @@
 (function(){
-  window.SITE = {nama:'NOCTYRA.FM', email:'halo@email.com', github:'https://github.com/namakamu', instagram:'https://instagram.com/namakamu', whatsapp:'https://wa.me/6281234567890'};
+  window.SITE = {nama:'noctyra.fm', email:'noctyra@lonely.web.id', github:'https://github.com/noctyrafm', instagram:'https://instagram.com/noctyra.fm', whatsapp:'https://wa.me/6285143590940'};
   document.querySelectorAll('[data-site]').forEach(e=>{ e.textContent = SITE[e.dataset.site]; });
   document.querySelectorAll('[data-href]').forEach(e=>{ e.href = e.dataset.href==='email' ? 'mailto:'+SITE.email : SITE[e.dataset.href]; });
   const logo=document.querySelector('.logo'); if(logo) logo.textContent=SITE.nama;
