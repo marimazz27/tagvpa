@@ -50,3 +50,6 @@ footer{text-align:center;padding:10px 20px 34px;font-size:13px;opacity:.6}
 
 /* hero di tengah-kiri seperti referensi */
 .hero{bottom:auto;top:50%;transform:translateY(-50%)}
+
+/* tombol menu di HP */
+@media(max-width:899px),(orientation:portrait){.menu{display:block}}
