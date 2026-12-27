@@ -4,7 +4,7 @@ const ROLE_1 = 'WEB', ROLE_2 = 'DEVELOPER', ROLE_TEXT = 'Web Developer';
 const USERNAME = 'namakamu';
 const PHOTO_DEPAN = '';       // link foto depan, contoh: 'https://i.imgur.com/AbCdEf1.png'
 const PHOTO_BELAKANG = '';    // link foto belakang (kosongkan kalau mau desain hati)
-const STRAP = '#11201d', CARD_A = '#1d2f2b', CARD_B = '#060f0d', METAL = 0xcfd8dc;
+const STRAP = '#0b0f0e', CARD_A = '#1d2f2b', CARD_B = '#060f0d', METAL = 0xcfd8dc;
 // ================================
 
 (function(){ // tampilkan error di layar kalau ada masalah
@@ -59,14 +59,14 @@ addEventListener('resize',resize); resize();
 // ---- lanyard (pita bertulisan) ----
 const sc=document.createElement('canvas'); sc.width=128; sc.height=512; const sg=sc.getContext('2d');
 sg.fillStyle=STRAP; sg.fillRect(0,0,128,512);
-sg.fillStyle='#2ee6b699'; sg.fillRect(8,0,4,512); sg.fillRect(116,0,4,512);
+sg.fillStyle='#ffffff1f'; sg.fillRect(8,0,4,512); sg.fillRect(116,0,4,512);
 sg.fillStyle='#fff'; sg.textAlign='center'; sg.textBaseline='middle';
-const strapTxt = NAMA_1+' '+NAMA_2+' •'; fit(sg,strapTxt,'800',40,226);
-for(const y of [128,384]){ sg.save(); sg.translate(64,y); sg.rotate(Math.PI/2); sg.fillText(strapTxt,0,0); sg.restore(); }
+const strapTxt = (NAMA_1+' '+NAMA_2).toUpperCase()+'  ■'; fit(sg,strapTxt,'800',30,226);
+for(const y of [128,384]){ sg.save(); sg.translate(64,y); sg.rotate(-Math.PI/2); sg.fillText(strapTxt,0,0); sg.restore(); }
 const strapTex = new THREE.CanvasTexture(sc);
 strapTex.wrapT = THREE.RepeatWrapping; strapTex.encoding = THREE.sRGBEncoding;
 
-const S=44, HW=.17, rg=new THREE.BufferGeometry();
+const S=44, HW=.12, rg=new THREE.BufferGeometry();
 const pos=new Float32Array((S+1)*6), uvs=new Float32Array((S+1)*4), nor=new Float32Array((S+1)*6), idxs=[];
 for(let j=0;j<=S;j++){ nor[j*6+2]=1; nor[j*6+5]=1; if(j<S){ const a=2*j; idxs.push(a,a+1,a+2,a+1,a+3,a+2); } }
 rg.setAttribute('position',new THREE.BufferAttribute(pos,3));
