@@ -54,3 +54,5 @@ footer{text-align:center;padding:10px 20px 34px;font-size:13px;opacity:.6}
 
 /* tombol menu di HP */
 @media(max-width:899px){.menu{display:block}}
+
+html.pg .links{margin-right:0}
