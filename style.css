@@ -47,3 +47,6 @@ html.pg nav{background:var(--panel);backdrop-filter:blur(10px);padding-bottom:12
 .wrap form{margin-top:26px;max-width:520px}
 .wrap input,.wrap textarea{width:100%;padding:13px 15px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;margin-bottom:10px}
 footer{text-align:center;padding:10px 20px 34px;font-size:13px;opacity:.6}
+
+/* hero di tengah-kiri seperti referensi */
+.hero{bottom:auto;top:50%;transform:translateY(-50%)}
