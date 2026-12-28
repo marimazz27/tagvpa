@@ -65,3 +65,5 @@ html.pg .links a.on{color:#2ee6b6;border-bottom-color:#2ee6b6;box-shadow:0 10px 
   .fd,.pd{display:none}
   .wv,.streak{scale:.55}
 }
+
+@media(min-width:721px){.pj-card:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - clamp(6px,1vw,13px))}}
