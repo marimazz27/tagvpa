@@ -3,23 +3,55 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>About | Nama Kamu</title>
-<link rel="stylesheet" href="style.css?v=5">
+<title>About | Noctyra</title>
+<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="about.css?v=1">
 </head>
 <body>
-<nav><a class="logo" href="index.html">nama kamu</a><div class="links"><a href="index.html">Home</a><a href="about.html" class="on">About</a><a href="skills.html">Skills</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a></div><button class="menu" aria-label="Menu">☰</button></nav>
-<main class="wrap">
-<span class="tag">about</span>
-<h2>Tentang <span class="hl">Saya</span></h2>
-<p class="lead">Halo, saya seorang web developer pemula dari Indonesia. Saya suka membangun aplikasi web modern yang rapi dan cepat, mulai dari frontend sampai backend, sambil terus memperbaiki setiap detailnya.</p>
-<div class="grid">
-<div class="box"><h3>Lokasi</h3><p>Indonesia</p></div>
-<div class="box"><h3>Fokus</h3><p>Frontend & Backend</p></div>
-<div class="box"><h3>Status</h3><p>Tersedia untuk proyek baru</p></div>
+<svg width="0" height="0" style="position:absolute"><symbol id="st" viewBox="0 0 24 24"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"/></symbol></svg>
+<div class="deco">
+  <i class="wv w1"></i><i class="wv w2"></i><i class="wv w3"></i><i class="wv w4"></i><i class="wv w5"></i><i class="wv w6"></i>
+  <i class="streak s1"></i><i class="streak s2"></i>
+  <i class="dots d1"></i><i class="dots d2"></i>
+  <span class="wm">FM</span>
+  <svg class="sp" style="left:49%;top:160px;--s:40px" fill="#2ee6b6"><use href="#st"/></svg>
+  <svg class="sp" style="left:54%;top:240px;--s:20px;animation-delay:1s" fill="#2ee6b6"><use href="#st"/></svg>
+  <svg class="sp" style="right:3%;top:52%;--s:30px;animation-delay:2s" fill="#2ee6b6"><use href="#st"/></svg>
 </div>
-<div class="btns" style="margin-top:26px"><a href="projects.html">Lihat Proyek</a><a href="contact.html">Kontak Saya</a></div>
+
+<nav><a class="logo" href="index.html">nama kamu</a><div class="links"><a href="index.html">Home</a><a href="about.html" class="on">About</a><a href="skills.html">Skills</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a></div><button class="menu" aria-label="Menu">☰</button></nav>
+
+<main class="ab">
+  <section class="ab-top">
+    <div>
+      <span class="ab-tag"><svg viewBox="0 0 24 24"><path d="M12 2l8 5v10l-8 5-8-5V7z" fill="#2ee6b6"/></svg>ABOUT ME</span>
+      <h2 class="ab-name"><span class="w1t" id="n1"></span> <span class="w2t" id="n2"></span></h2>
+      <p class="ab-head" id="head"></p>
+      <div class="ab-line"></div>
+      <p class="ab-desc" id="desc"></p>
+    </div>
+    <div class="ab-right">
+      <div class="ab-pw">
+        <i class="ab-ring back"></i>
+        <div class="ab-photo" id="photo"></div>
+        <i class="ab-ring front"></i>
+      </div>
+      <div class="ab-card" id="info"></div>
+    </div>
+  </section>
+
+  <section class="ab-bottom">
+    <div class="ab-box"><h3 id="h-minat"></h3><div class="ab-chips" id="minat"></div></div>
+    <div class="ab-box"><h3 id="h-tujuan"></h3><p class="ab-goal" id="goal"></p>
+      <svg class="ab-chart" viewBox="0 0 150 120" fill="none"><rect x="8" y="84" width="20" height="30" rx="3" fill="#2ee6b633"/><rect x="38" y="68" width="20" height="46" rx="3" fill="#2ee6b655"/><rect x="68" y="52" width="20" height="62" rx="3" fill="#2ee6b677"/><rect x="98" y="34" width="20" height="80" rx="3" fill="#2ee6b699"/><path d="M6 72Q70 66 122 20" stroke="#2ee6b6" stroke-width="7" stroke-linecap="round"/><path d="M100 14h28v28" stroke="#2ee6b6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+  </section>
+
+  <p class="ab-quote"><span id="quote"></span></p>
+  <div class="ab-foot"><span>© <span id="yr"></span> <span class="up" data-site="nama">NOCTYRA.FM</span> - Vibe Coding Berkelas</span></div>
 </main>
-<footer>© <span id="yr"></span> <span data-site="nama">nama kamu</span> · dibuat dengan Three.js</footer>
-<script src="nav.js?v=5"></script>
+
+<script src="nav.js?v=7"></script>
+<script src="about.js?v=1"></script>
 </body>
 </html>
