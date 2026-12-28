@@ -3,18 +3,36 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Projects | Nama Kamu</title>
-<link rel="stylesheet" href="style.css?v=5">
+<title>Projects | Noctyra</title>
+<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="projects.css?v=1">
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute"><symbol id="st" viewBox="0 0 24 24"><path d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12 7-1 11-5 12-12z"/></symbol></svg>
+<div class="deco">
+  <i class="wv w1"></i><i class="wv w2"></i><i class="wv w3"></i><i class="wv w4"></i><i class="wv w5"></i><i class="wv w6"></i>
+  <i class="streak s1"></i><i class="streak s2"></i>
+  <i class="dots d1"></i><i class="dots d2"></i>
+  <svg class="sp" style="left:calc(50% - 16px);top:70px;--s:32px" fill="#2ee6b6"><use href="#st"/></svg>
+  <svg class="sp" style="right:20%;top:170px;--s:46px;animation-delay:.7s" fill="#2ee6b6"><use href="#st"/></svg>
+  <svg class="sp" style="left:17%;top:285px;--s:18px;animation-delay:1.4s" fill="#2ee6b6"><use href="#st"/></svg>
+  <svg class="sp" style="right:5%;top:52%;--s:50px;animation-delay:2.1s" fill="#2ee6b6"><use href="#st"/></svg>
+</div>
+<div class="fd"><i></i><i></i><i></i></div>
+<div class="pd"><i></i><i></i><i></i></div>
+
 <nav><a class="logo" href="index.html">nama kamu</a><div class="links"><a href="index.html">Home</a><a href="about.html">About</a><a href="skills.html">Skills</a><a href="projects.html" class="on">Projects</a><a href="contact.html">Contact</a></div><button class="menu" aria-label="Menu">☰</button></nav>
-<main class="wrap">
-<span class="tag">projects</span>
-<h2>Proyek <span class="hl">Saya</span></h2>
-<p class="lead">Beberapa hal yang pernah saya buat. Ganti judul, deskripsi, dan tombol Lihat dengan link proyekmu.</p>
-<div class="grid"><div class="box"><h3>Website Komunitas</h3><p>Situs komunitas lengkap dengan halaman info dan sistem login.</p><div class="chips"><span>HTML</span><span>CSS</span><span>Firebase</span></div><div class="btns" style="margin-top:16px"><a href="#">Lihat</a></div></div><div class="box"><h3>Aplikasi Catatan</h3><p>Aplikasi catatan sederhana yang tersimpan online dan nyaman dipakai di HP.</p><div class="chips"><span>JavaScript</span><span>Firestore</span></div><div class="btns" style="margin-top:16px"><a href="#">Lihat</a></div></div><div class="box"><h3>Dashboard Admin</h3><p>Panel admin untuk mengelola data dengan tampilan yang bersih.</p><div class="chips"><span>JavaScript</span><span>Auth</span></div><div class="btns" style="margin-top:16px"><a href="#">Lihat</a></div></div></div>
+
+<main class="pj">
+  <span class="pj-tag"><i></i>PROJECTS</span>
+  <h2 class="pj-title"><span class="w1t">Proyek</span> <span class="w2t">Saya</span></h2>
+  <p class="pj-sub">Beberapa hal yang pernah saya buat.</p>
+  <div class="pj-div"><svg style="width:38px;height:38px" fill="#2ee6b6"><use href="#st"/></svg></div>
+  <div class="pj-grid" id="grid"></div>
+  <div class="pj-foot"><span>© <span id="yr"></span> <span class="up" data-site="nama">NOCTYRA.FM</span> - Vibe Coding Berkelas</span></div>
 </main>
-<footer>© <span id="yr"></span> <span data-site="nama">nama kamu</span> · dibuat dengan Three.js</footer>
-<script src="nav.js?v=5"></script>
+
+<script src="nav.js?v=7"></script>
+<script src="projects.js?v=1"></script>
 </body>
 </html>
