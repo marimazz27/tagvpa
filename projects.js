@@ -1,13 +1,12 @@
 // ====== DAFTAR PROYEK ======
-// icon: globe | clipboard | monitor | tiktok | github | heart | code | star
+// icon: globe | clipboard | monitor | tiktok | github | heart | code | star | link | server
 // href: link proyeknya ('#' kalau belum ada). Tambah atau hapus baris sesuka kamu.
 const PROJECTS = [
-  {icon:'globe',     title:'Website Komunitas', desc:'Situs komunitas dengan sistem login dan fitur lengkap.', href:'#'},
-  {icon:'clipboard', title:'Aplikasi Catatan',  desc:'Aplikasi catatan online yang simpel dan modern.',       href:'#'},
-  {icon:'monitor',   title:'Dashboard Admin',   desc:'Panel admin untuk mengelola data dengan mudah.',        href:'#'},
-  {icon:'tiktok',    title:'TikTok Bot',        desc:'Bot untuk mengelola konten TikTok.',                    href:'#'},
-  {icon:'github',    title:'Project GitHub',    desc:'Kumpulan proyek menarik di GitHub.',                    href:SITE.github},
-  {icon:'heart',     title:'Donate',            desc:'Dukung saya agar terus berkarya.',                      href:'#'}
+  {icon:'clipboard', title:'Online CBT',               desc:'Sistem ujian online dengan login siswa dan kisi-kisi.',       href:'https://cbt.fortyex.web.id/'},
+  {icon:'link',      title:'Link Bio',                 desc:'Halaman link bio berisi profil, sosial media, dan dukungan.', href:'https://bio.mrjhonmc.web.id/'},
+  {icon:'monitor',   title:'Website Portofolio',       desc:'Portofolio dengan kartu ID 3D yang bisa ditarik.',            href:'https://noctyra.fortyex.web.id/'},
+  {icon:'star',      title:'Portofolio & Galeri',      desc:'Website portofolio pribadi dengan galeri foto dan playlist.', href:'https://fiiselfi.web.id/'},
+  {icon:'server',    title:'Minecraft Server Checker', desc:'Pantau status server Minecraft Java dan Bedrock real-time.',  href:'https://mrjhonmc.web.id/'}
 ];
 // ===========================
 
@@ -23,7 +22,9 @@ const ICONS = {
   github: '<svg viewBox="0 0 24 24" fill="#fff"><path d="'+GH+'"/></svg>',
   heart: '<svg viewBox="0 0 24 24" fill="'+T+'"><path d="M12 21s-8-5.2-8-11a4.500 4.500 0 0 1 8-2.800A4.500 4.500 0 0 1 20 10c0 5.800-8 11-8 11z"/></svg>',
   code: '<svg viewBox="0 0 24 24" '+S+'><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>',
-  star: '<svg viewBox="0 0 24 24" fill="'+T+'"><path d="M12 2l3 6.500 7 .8-5.200 4.800 1.500 7L12 17.500 5.700 21l1.500-7L2 9.300l7-.8z"/></svg>'
+  star: '<svg viewBox="0 0 24 24" fill="'+T+'"><path d="M12 2l3 6.500 7 .8-5.200 4.800 1.500 7L12 17.500 5.700 21l1.500-7L2 9.300l7-.8z"/></svg>',
+  link: '<svg viewBox="0 0 24 24" '+S+'><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>',
+  server: '<svg viewBox="0 0 24 24" '+S+'><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01"/></svg>'
 };
 const ARROW = '<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
 
