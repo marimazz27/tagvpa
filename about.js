@@ -5,6 +5,7 @@ const ABOUT = {
   nama2: 'Maulana',
   headline: 'Seorang pelajar yang selalu ingin belajar, berkembang, dan berkarya di dunia digital.',
   desc: 'Saya tertarik pada teknologi, pemrograman, dan desain digital. Melalui website ini, saya ingin berbagi sedikit tentang diri saya, serta perjalanan belajar saya sebagai pelajar.',
+  ukuranFoto: 70,   // ukuran foto dalam persen: 100 = ukuran penuh, 60 = lebih kecil, 50 = setengah
   foto: 'https://i.imgur.com/s0fiiMc.png',   // link foto, contoh: 'https://i.imgur.com/AbCdEf1.png' (kosongkan = siluet)
   // icon: school | mosque | book | star | code | palette | chip | play | music | target
   info: [
@@ -39,6 +40,7 @@ const ic = k => ICONS[k] || ICONS.star;
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const $ = id => document.getElementById(id);
 
+document.documentElement.style.setProperty('--fs', (ABOUT.ukuranFoto || 70) / 100);
 $('n1').textContent = ABOUT.nama1;
 $('n2').textContent = ABOUT.nama2;
 $('head').textContent = ABOUT.headline;
