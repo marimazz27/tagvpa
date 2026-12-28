@@ -5,7 +5,7 @@ const ABOUT = {
   nama2: 'Maulana',
   headline: 'Seorang pelajar yang selalu ingin belajar, berkembang, dan berkarya di dunia digital.',
   desc: 'Saya tertarik pada teknologi, pemrograman, dan desain digital. Melalui website ini, saya ingin berbagi sedikit tentang diri saya, serta perjalanan belajar saya sebagai pelajar.',
-  foto: '',   // link foto, contoh: 'https://i.imgur.com/AbCdEf1.png' (kosongkan = siluet)
+  foto: 'https://i.imgur.com/s0fiiMc.png',   // link foto, contoh: 'https://i.imgur.com/AbCdEf1.png' (kosongkan = siluet)
   // icon: school | mosque | book | star | code | palette | chip | play | music | target
   info: [
     {icon:'school', text:'SMK Darul Abror'},
