@@ -5,7 +5,7 @@ const ABOUT = {
   nama2: 'Maulana',
   headline: 'Seorang pelajar yang selalu ingin belajar, berkembang, dan berkarya di dunia digital.',
   desc: 'Saya tertarik pada teknologi, pemrograman, dan desain digital. Melalui website ini, saya ingin berbagi sedikit tentang diri saya, serta perjalanan belajar saya sebagai pelajar.',
-  ukuranFoto: 70,   // ukuran foto dalam persen: 100 = ukuran penuh, 60 = lebih kecil, 50 = setengah
+  ukuranFoto: 40,   // ukuran foto dalam persen: 100 = ukuran penuh, 60 = lebih kecil, 50 = setengah
   foto: 'https://i.imgur.com/s0fiiMc.png',   // link foto, contoh: 'https://i.imgur.com/AbCdEf1.png' (kosongkan = siluet)
   // icon: school | mosque | book | star | code | palette | chip | play | music | target
   info: [
@@ -15,7 +15,7 @@ const ABOUT = {
   ],
   minat: [
     {icon:'code', text:'Coding'}, {icon:'palette', text:'Desain'}, {icon:'chip', text:'Teknologi'},
-    {icon:'play', text:'Anime'},  {icon:'music', text:'Musik'}
+    {icon:'play', text:'JKT48'},  {icon:'music', text:'Musik'}
   ],
   tujuan: 'Terus belajar, mengembangkan kemampuan, dan menciptakan karya digital yang bermanfaat.',
   quote: 'Terus Belajar, Terus Berkarya, Terus Berkembang.'
