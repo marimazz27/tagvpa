@@ -107,12 +107,20 @@ function drawFront(img){
   g.textAlign='left'; g.fillStyle='#ffffff1c';                      // tulisan besar di belakang foto
   fit(g,ROLE_1,'italic 900',120,430); g.fillText(ROLE_1,40,560);
   fit(g,ROLE_2,'italic 900',120,430); g.fillText(ROLE_2,40,665);
-  if(img){ const bx=20, by=330, bw=FW-40, bh=FH-by-20, r=Math.max(bw/img.width,bh/img.height), w=img.width*r, h=img.height*r;
-    g.save(); g.beginPath(); g.rect(bx,by,bw,bh); g.clip(); g.drawImage(img,bx+(bw-w)/2,by+(bh-h)*.2,w,h); g.restore(); }
+  if(img){ const bx=20, by=250, bw=FW-40, bh=FH-by-20, r=Math.max(bw/img.width,bh/img.height), w=img.width*r, h=img.height*r;
+    const oc=document.createElement('canvas'); oc.width=bw; oc.height=bh; const og=oc.getContext('2d');
+    og.drawImage(img,(bw-w)/2,(bh-h)*.1,w,h);
+    og.globalCompositeOperation='destination-in';                       // sisi atas foto dipudarkan
+    const fd=og.createLinearGradient(0,0,0,bh); fd.addColorStop(0,'#0000'); fd.addColorStop(.4,'#000'); fd.addColorStop(1,'#000');
+    og.fillStyle=fd; og.fillRect(0,0,bw,bh);
+    og.globalCompositeOperation='source-over';                          // bawah digelapkan supaya tulisan terbaca
+    const bd=og.createLinearGradient(0,bh*.72,0,bh); bd.addColorStop(0,'#0000'); bd.addColorStop(1,'#030d0bcc');
+    og.fillStyle=bd; og.fillRect(0,bh*.72,bw,bh*.28);
+    g.drawImage(oc,bx,by); }
   else { g.fillStyle='#33433f'; g.beginPath(); g.arc(256,500,62,0,7); g.fill();
     g.beginPath(); g.ellipse(256,700,140,120,0,0,7); g.fill(); }
   g.restore();
-  g.fillStyle='#2ee6b6'; g.font=`600 20px ui-monospace,monospace`; g.fillText('</> ID CARD',44,128);
+  g.textAlign='left'; g.fillStyle='#2ee6b6'; g.font=`600 20px ui-monospace,monospace`; g.fillText('</> ID CARD',44,128);
   g.fillStyle='#fff'; fit(g,NAMA_1,'italic 900',92,370); g.fillText(NAMA_1,44,225);
   g.lineWidth=3; g.strokeStyle='#2ee6b6'; fit(g,NAMA_2,'italic 900',92,370); g.strokeText(NAMA_2,44,310);
   ['★','◆','▲','✦'].forEach((s,i)=>{ const y=250+i*62; g.fillStyle='#ffffff22'; g.beginPath(); g.arc(452,y,22,0,7); g.fill();
