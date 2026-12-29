@@ -1,7 +1,7 @@
 // ====== LINK KONTAK ======
 // Ganti isinya di sini. Semua kartu di halaman Contact membaca dari sini.
 const CONTACT = {
-  email:     'noctyra@lonely.web.id',
+  email:     'mail@noctyra.web.id',
   whatsapp:  'https://wa.me/6285143590940',
   instagram: 'https://instagram.com/noctyra.fm',
   tiktok:    'https://www.tiktok.com/@noctyra.fm',
