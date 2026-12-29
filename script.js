@@ -3,7 +3,7 @@ const NAMA_1 = 'NOCTYRA', NAMA_2 = 'FM';
 const ROLE_1 = 'WEB', ROLE_2 = 'DEVELOPER', ROLE_TEXT = 'Web Developer';
 const USERNAME = 'NOCTYRA.FM';
 const PHOTO_DEPAN = 'https://i.imgur.com/s0fiiMc.png';       // link foto depan, contoh: 'https://i.imgur.com/AbCdEf1.png'
-const PHOTO_BELAKANG = '';    // link foto belakang (kosongkan kalau mau desain hati)
+const PHOTO_BELAKANG = 'https://i.imgur.com/MN4a3Uz.png';    // link foto belakang (kosongkan kalau mau desain hati)
 const STRAP = '#0b0f0e', CARD_A = '#1d2f2b', CARD_B = '#060f0d', METAL = 0xcfd8dc;
 // ================================
 
