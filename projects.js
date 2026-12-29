@@ -4,7 +4,7 @@
 const PROJECTS = [
   {icon:'clipboard', title:'Online CBT',               desc:'Sistem ujian online dengan login siswa dan kisi-kisi.',       href:'https://cbt.fortyex.web.id/'},
   {icon:'link',      title:'Link Bio',                 desc:'Halaman link bio berisi profil, sosial media, dan dukungan.', href:'https://bio.mrjhonmc.web.id/'},
-  {icon:'monitor',   title:'Website Portofolio',       desc:'Portofolio dengan kartu ID 3D yang bisa ditarik.',            href:'https://noctyra.fortyex.web.id/'},
+  {icon:'monitor',   title:'Website Portofolio',       desc:'Portofolio dengan kartu ID 3D yang bisa ditarik.',            href:'https://noctyra.web.id/'},
   {icon:'star',      title:'Portofolio & Galeri',      desc:'Website portofolio pribadi dengan galeri foto dan playlist.', href:'https://fiiselfi.web.id/'},
   {icon:'server',    title:'Minecraft Server Checker', desc:'Pantau status server Minecraft Java dan Bedrock real-time.',  href:'https://mrjhonmc.web.id/'}
 ];
